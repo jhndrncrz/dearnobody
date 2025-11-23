@@ -1,9 +1,13 @@
-import { render, screen } from '@/test-utils';
-import { Welcome } from './Welcome';
+import { describe, it } from 'node:test';
+
+import { testRender } from '@/utilities/test/render';
+import { screen } from '@/utilities/test/testing-library';
+
+import { Hero } from './Hero';
 
 describe('Welcome component', () => {
   it('has correct Next.js theming section link', () => {
-    render(<Welcome />);
+    testRender(<Hero />);
     expect(screen.getByText('this guide')).toHaveAttribute(
       'href',
       'https://mantine.dev/guides/next/'

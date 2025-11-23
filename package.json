@@ -1,5 +1,5 @@
 {
-  "name": "mantine-next-template",
+  "name": "dear-nobody",
   "version": "1.0.0",
   "private": true,
   "scripts": {
@@ -63,5 +63,5 @@
     "typescript": "5.9.3",
     "typescript-eslint": "^8.46.0"
   },
-  "packageManager": "yarn@4.11.0"
+  "packageManager": "pnpm@10.22.0"
 }
