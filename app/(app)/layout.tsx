@@ -1,10 +1,9 @@
 import { ReactNode } from 'react';
-
 import { ColorSchemeScript, mantineHtmlProps, MantineProvider } from '@mantine/core';
-
 import { theme } from '@/utilities/ui/theme';
 
 import '@mantine/core/styles.css';
+import '@mantine/tiptap/styles.css';
 
 export const metadata = {
   title: 'dear nobody',

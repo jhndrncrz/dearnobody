@@ -1,19 +1,19 @@
-import { PrismaBetterSqlite3 } from "@prisma/adapter-better-sqlite3";
-
-import { PrismaClient } from "@/generated/prisma/client";
-
-import { environment } from "@/utilities/configuration/environment";
+import { PrismaBetterSqlite3 } from '@prisma/adapter-better-sqlite3';
+import { PrismaClient } from '@/generated/prisma/client';
+import { environment } from '@/utilities/configuration/environment';
 
 const globalForPrisma = global as unknown as { prisma: PrismaClient };
 
 const adapter = new PrismaBetterSqlite3({
-    url: environment.databaseUrl,
+  url: environment.databaseUrl,
 });
 
-export const prisma = globalForPrisma.prisma || new PrismaClient({
-  adapter,
-});
+export const prisma =
+  globalForPrisma.prisma ||
+  new PrismaClient({
+    adapter,
+  });
 
-if (process.env.NODE_ENV !== "production") {
-    globalForPrisma.prisma = prisma;
+if (process.env.NODE_ENV !== 'production') {
+  globalForPrisma.prisma = prisma;
 }

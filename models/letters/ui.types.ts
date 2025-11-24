@@ -1,6 +1,6 @@
 export interface LetterCardUI {
-    sender?: string;
-    receiver?: string;
-    content: string;
-    createdAt: Date;
+  sender?: string;
+  receiver?: string;
+  content: string;
+  createdAt: Date;
 }

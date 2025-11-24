@@ -1,8 +1,6 @@
 import { describe, it } from 'node:test';
-
-import { testRender } from '@/utilities/test/testRender';
 import { screen } from '@/utilities/test/testingLibrary';
-
+import { testRender } from '@/utilities/test/testRender';
 import { Hero } from './Hero';
 
 describe('Welcome component', () => {

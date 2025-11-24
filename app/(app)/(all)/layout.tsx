@@ -1,18 +1,20 @@
-import { AppShell, AppShellHeader, AppShellMain } from "@mantine/core";
-import { ReactNode } from "react";
-import { Hero } from "../_components/Hero";
+import { ReactNode } from 'react';
+import { AppShell, AppShellHeader, AppShellMain, Box, Center, } from '@mantine/core';
+import { Hero } from './_components/Hero';
 
 export default function Layout({ children }: { children: ReactNode }) {
-    return (
+  return (
     <>
-        <AppShell>
-            <AppShellHeader>
-                <Hero />
-            </AppShellHeader>
-            <AppShellMain>
-                {children}
-            </AppShellMain>
-        </AppShell>
+      <AppShell header={{ height: '100', offset: true }} padding="xl">
+        <AppShellHeader
+          component={Center}
+        >
+          <Box>
+            <Hero />
+          </Box>
+        </AppShellHeader>
+        <AppShellMain>{children}</AppShellMain>
+      </AppShell>
     </>
-    );
+  );
 }

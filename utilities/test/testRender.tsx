@@ -1,6 +1,5 @@
 import { render } from '@testing-library/react';
 import { MantineProvider } from '@mantine/core';
-
 import { theme } from '@/utilities/ui/theme';
 
 export function testRender(ui: React.ReactNode) {
