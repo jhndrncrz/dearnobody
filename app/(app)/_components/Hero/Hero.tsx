@@ -1,12 +1,9 @@
 import { Text, Title } from '@mantine/core';
 
-import classes from './Hero.module.css';
-
 export function Hero() {
   return (
     <>
       <Title 
-        className={classes.title} 
         ta="center" 
       >
         dear{' '}

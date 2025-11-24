@@ -1,18 +1,28 @@
 
 
-import { Card } from '@mantine/core';
+import { Card, Group } from '@mantine/core';
 
-import { LetterCardProps } from './LetterCard.types';
+import { LetterCardUI } from "@/models/letters";
 
-export function LetterCard({ senderName, message }: LetterCardProps) {
+import { formatLetterCardDate } from './_utilities/formatLetterCardDate';
+
+export interface LetterCardProps {
+  letter: LetterCardUI;
+}
+
+export function LetterCard({ letter }: LetterCardProps) {
   return (
     <>
       <Card>
         <Card.Section>
-          {senderName}
+          <Group align='space-between'>
+            <span>{letter.receiver}</span>
+            <span>{formatLetterCardDate(letter.createdAt)}</span>
+          </Group>
+          
         </Card.Section>
         
-        {message}
+        {letter.content}
       </Card>
     </>
   );

@@ -1,15 +1,30 @@
-import { SimpleGrid } from '@mantine/core';
+import { Card, SimpleGrid, Text } from '@mantine/core';
 
-import { LettersProps } from './LettersList.types';
+import { LetterCardUI } from "@/models/letters";
+
 import { LetterCard } from './LetterCard';
 
+export interface LettersListProps {
+    data: LetterCardUI[];
+}
 
-export function Letters({ data }: LettersProps) {
+export function Letters({ data }: LettersListProps) {
   return (
     <>
-      <SimpleGrid>
-        {...data.map(l => <LetterCard senderName={l.senderName} message={l.message} />)}
-      </SimpleGrid>
+      <Card>
+        {
+          data.length === 0 ? 
+          (
+            <Text>
+              No letters found.
+            </Text>
+          ) :
+          (<SimpleGrid>
+            {...data.map(l => 
+              <LetterCard letter={l} />)}
+          </SimpleGrid>)
+        }
+      </Card>
     </>
   );
 }

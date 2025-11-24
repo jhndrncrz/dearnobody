@@ -1,14 +1,17 @@
-import '@mantine/core/styles.css';
+import { ReactNode } from 'react';
 
 import { ColorSchemeScript, mantineHtmlProps, MantineProvider } from '@mantine/core';
-import { theme } from '../../utilities/ui/theme';
+
+import { theme } from '@/utilities/ui/theme';
+
+import '@mantine/core/styles.css';
 
 export const metadata = {
-  title: 'Mantine Next.js template',
-  description: 'I am using Mantine with Next.js!',
+  title: 'dear nobody',
+  description: 'A graveyard of forgotten letters.',
 };
 
-export default function RootLayout({ children }: { children: any }) {
+export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en" {...mantineHtmlProps}>
       <head>

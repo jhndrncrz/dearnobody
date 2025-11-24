@@ -1,0 +1,8 @@
+onlyBuiltDependencies:
+  - '@prisma/engines'
+  - better-sqlite3
+  - core-js-pure
+  - esbuild
+  - prisma
+  - sharp
+  - unrs-resolver

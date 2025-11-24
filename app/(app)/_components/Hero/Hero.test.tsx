@@ -1,7 +1,7 @@
 import { describe, it } from 'node:test';
 
-import { testRender } from '@/utilities/test/render';
-import { screen } from '@/utilities/test/testing-library';
+import { testRender } from '@/utilities/test/testRender';
+import { screen } from '@/utilities/test/testingLibrary';
 
 import { Hero } from './Hero';
 
