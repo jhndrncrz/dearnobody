@@ -1,4 +1,4 @@
-import { Card, Paper, SimpleGrid, Text } from '@mantine/core';
+import { Paper, SimpleGrid, Text } from '@mantine/core';
 import { LetterCardUI } from '@/models/letters';
 import { LetterCard } from './LetterCard';
 
@@ -13,7 +13,16 @@ export function LettersList({ data }: LettersListProps) {
         {data.length === 0 ? (
           <Text>No letters found.</Text>
         ) : (
-          <SimpleGrid cols={4} spacing='xs' verticalSpacing='xs'>{...data.map((l) => <LetterCard letter={l} />)}</SimpleGrid>
+          <SimpleGrid 
+            cols={{
+              sm: 2,
+              lg: 4
+            }} 
+            spacing='xs' 
+            verticalSpacing='xs'
+          >
+              {...data.map((l) => <LetterCard letter={l} />)}
+          </SimpleGrid>
         )}
       </Paper>
     </>
